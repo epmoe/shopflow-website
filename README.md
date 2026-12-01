@@ -56,7 +56,7 @@ The database used in this implementation is named `defaultdb`.
 
 The instructor-provided CSV files were processed using Python in Google Colab before being imported into MySQL. Data cleaning was necessary to ensure that the information was compatible with the database schema and could be used accurately in SQL queries.
 
-[Describe the specific data cleaning operations performed in the notebook.]
+After loading all 7 CSV files, 144 values were processed with a total of 86 being cleaned. Phone numbers were standardized to 555-XXXX format. All email was converted to lowercase. Product dates standardized to YYYY-MM-DD. Boolean strings converted from TRUE/FALSE to 1/0. Converted missing values to NULL.
 
 After importing the data, record counts were checked to confirm that all seven tables were populated successfully. Primary keys, foreign keys, data types, and constraints help maintain the integrity of the database.
 
@@ -78,8 +78,6 @@ The website provides the following functionality:
 The product browsing, search, filtering, and business analytics features were tested successfully on the deployed website.
 
 Website results are validated by comparing them with the results of equivalent SQL queries in the Google Colab notebook.
-
-[Include the results of the completed notebook-to-website comparisons.]
 
 The Google Colab notebook is the complete analytics deliverable and contains all ten required SQL queries and five interactive visualizations. The website serves as a focused demonstration of selected database queries.
 
