@@ -23,6 +23,7 @@
             <div class="search-container">
                 <input type="text" id="search-input" placeholder="Search products...">
                 <button onclick="searchProducts()" class="btn">Search</button>
+                maxlength="100"
                 
                 <select id="category-filter" onchange="filterByCategory()">
                     <option value="">All Categories</option>
@@ -68,6 +69,7 @@
             <div class="form-group">
                 <input type="email" id="customer-email" placeholder="Enter customer email">
                 <button onclick="lookupCustomer()" class="btn">Find Customer</button>
+                maxlength="100"
             </div>
             <div id="customer-result"></div>
         </section>
@@ -76,6 +78,7 @@
     <footer>
         <p>&copy; 2026 ShopFlow - CISS 340 Database Project</p>
         <p>The data used in this website is realistic, instructor-provided and fictional</p>
+        <p>The frontend Javascript makes a request to the Netlify function. The Netlify function validates the input and performs a standardized input SQL query over TLS on a read-only account. The results are returned as JSON for the browser.</p>
     </footer>
 
     <script src="js/app.js"></script>
