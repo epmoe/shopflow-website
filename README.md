@@ -17,9 +17,9 @@ The website is hosted on Netlify, while the MySQL database is hosted on Aiven.
 
 Browser → Netlify Page → Netlify Function/API → Aiven MySQL → JSON → Browser
 
-When a user interacts with the website, JavaScript sends a request to a Netlify Function. The function connects to the MySQL database, executes a SQL query, and returns the results in JSON format. The website then displays the returned information to the user.
+The request path starts with the Javascript (app.js) calling the Netlify function. The function then validates the input and uses parametrized SQL over TLS on the read-only account. Aiven returns the data requested by the function to the function. The function then sends to the browser formatted as JSON to the browser. 
 
-This allows users to retrieve information from the database without directly connecting to it or having access to database credentials.
+The website cannot directly communicate with the database for several security-related reasons. Without a server-side API to handle the secrets and connection details, you must hardcode the database credentials into the frontend Java script that runs in the user’s browser. All that sensitive information would have to be held by the user’s device, giving them unrestricted access to the database. In the Shopflow example, the Netlify environment variables hold the sensitive connection details so the functions can access them securely while never exposing them on the frontend. A direct connection requires the database to be available on the internet, allowing them to bypass input validation that is usually handled by the Netlify function. 
 
 ## 3. Database Tables and Relationships
 
