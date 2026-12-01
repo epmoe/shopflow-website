@@ -50,7 +50,7 @@ Primary and foreign keys establish the following one-to-many relationships:
 
 The `order_items` table acts as a bridge between the `orders` and `products` tables, allowing multiple products to be associated with multiple orders.
 
-The database used in this implementation is named `defaultdb`.
+The database used in this implementation is named `shopflow`.
 
 ## 4. Data Cleaning and Validation
 
