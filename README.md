@@ -75,7 +75,7 @@ The website provides the following functionality:
 - Viewing revenue analysis
 - Viewing order status distributions
 
-The product browsing, search, filtering, and business analytics features were tested successfully on the deployed website.
+The product browsing, search, filtering, and business analytics features were tested successfully on the deployed website. When no input is provided to the product search a "No products found." message appears. When random strings that match no entries are used in the product search the same happens. All 4 business analytics buttons were used and successfully return the relevant tables.
 
 Website results are validated by comparing them with the results of equivalent SQL queries in the Google Colab notebook.
 
