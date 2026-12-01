@@ -21,9 +21,8 @@
         <section id="search-section">
             <h2>Search & Filter</h2>
             <div class="search-container">
-                <input type="text" id="search-input" placeholder="Search products...">
+                <input type="text" maxlength="100" id="search-input" placeholder="Search products...">
                 <button onclick="searchProducts()" class="btn">Search</button>
-                maxlength="100"
                 
                 <select id="category-filter" onchange="filterByCategory()">
                     <option value="">All Categories</option>
@@ -67,9 +66,8 @@
         <section id="customer-lookup">
             <h2>Customer Lookup</h2>
             <div class="form-group">
-                <input type="email" id="customer-email" placeholder="Enter customer email">
+                <input type="email" maxlength="100" id="customer-email" placeholder="Enter customer email">
                 <button onclick="lookupCustomer()" class="btn">Find Customer</button>
-                maxlength="100"
             </div>
             <div id="customer-result"></div>
         </section>
